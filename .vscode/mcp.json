@@ -1,0 +1,14 @@
+{
+  "servers": {
+    "store-contextmap-ro": {
+      "type": "stdio",
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "args": [
+        "${workspaceFolder}/mcp_contextmap_ro.py"
+      ],
+      "env": {
+        "CONTEXTMAP_URL": "http://127.0.0.1:18082"
+      }
+    }
+  }
+}

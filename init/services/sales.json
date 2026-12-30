@@ -1,0 +1,21 @@
+{
+  "context": "sales",
+  "summary": "From the cart to the confirmed order.",
+  "team": "sales",
+  "suppliers": [
+    {
+      "context": "payment",
+      "relation": "ACL",
+      "through": "API POST /settlements, translated by PaymentClient"
+    },
+    {
+      "context": "inventory",
+      "relation": "OHS/PL",
+      "through": "public API GET /availability"
+    }
+  ],
+  "customers": [
+    "shipping",
+    "analytics"
+  ]
+}

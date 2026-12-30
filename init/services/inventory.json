@@ -1,0 +1,10 @@
+{
+  "context": "inventory",
+  "summary": "Know what is available.",
+  "team": "logistics",
+  "suppliers": [],
+  "customers": [
+    "sales",
+    "shipping"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "store-contextmap-ro": {
+      "command": "./.venv/bin/python",
+      "args": [
+        "mcp_contextmap_ro.py"
+      ],
+      "env": {
+        "CONTEXTMAP_URL": "http://127.0.0.1:18082"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "context": "analytics",
+  "summary": "Measure the activity.",
+  "team": "finance",
+  "suppliers": [
+    {
+      "context": "sales",
+      "relation": "Conformist",
+      "through": "OrderPlaced event, used as is"
+    },
+    {
+      "context": "payment",
+      "relation": "Conformist",
+      "through": "PaymentAccepted event"
+    },
+    {
+      "context": "shipping",
+      "relation": "Conformist",
+      "through": "direct read of its database"
+    }
+  ],
+  "customers": []
+}

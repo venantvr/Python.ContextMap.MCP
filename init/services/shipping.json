@@ -1,0 +1,18 @@
+{
+  "context": "shipping",
+  "summary": "From the prepared parcel to the delivered parcel.",
+  "team": "logistics",
+  "suppliers": [
+    {
+      "context": "sales",
+      "relation": "Customer/Supplier",
+      "through": "OrderPlaced event"
+    },
+    {
+      "context": "inventory",
+      "relation": "Shared Kernel",
+      "through": "shared library item-reference"
+    }
+  ],
+  "customers": []
+}

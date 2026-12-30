@@ -1,0 +1,16 @@
+{
+  "context": "payment",
+  "summary": "Collect and refund.",
+  "team": "finance",
+  "suppliers": [
+    {
+      "context": "bank",
+      "relation": "ACL",
+      "through": "the bank's API, translated by BankGateway"
+    }
+  ],
+  "customers": [
+    "sales",
+    "analytics"
+  ]
+}
